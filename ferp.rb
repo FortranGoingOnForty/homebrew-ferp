@@ -1,8 +1,8 @@
 class Ferp < Formula
   desc "A GNU grep clone written in Fortran"
   homepage "https://github.com/FortranGoingOnForty/ferp"
-  url "https://github.com/FortranGoingOnForty/ferp/archive/refs/tags/v0.8.7.tar.gz"
-  sha256 "c40e7670c8ac7631c921e47fb304ba383d567046803d40bfe008506f31f0f255"
+  url "https://github.com/FortranGoingOnForty/ferp/archive/refs/tags/v0.9.0.tar.gz"
+  sha256 "bf224a963f43a896d17b0f42c4faf71bee174d7eae6a68cf53262464f3e396e5"
   head "https://github.com/FortranGoingOnForty/ferp.git", branch: "trunk"
 
   depends_on "gcc" => :build
