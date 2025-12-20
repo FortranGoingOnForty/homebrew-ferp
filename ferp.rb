@@ -10,6 +10,7 @@ class Ferp < Formula
   depends_on "pcre2"
 
   def install
+    mkdir_p "build"
     system "make", "release", "FC=gfortran"
     bin.install "ferp"
 
