@@ -10,8 +10,9 @@ class Ferp < Formula
   depends_on "pcre2"
 
   def install
-    mkdir_p "build"
-    system "make", "release", "FC=gfortran"
+    # Use -j1 to avoid race condition: release target runs clean, then parallel jobs
+    # start before build directory is recreated
+    system "make", "-j1", "release", "FC=gfortran"
     bin.install "ferp"
 
     # Install documentation
